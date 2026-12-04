@@ -102,7 +102,7 @@ Repayment expectations
 ✅ Financial Assessment
 Collect key financial indicators:
 
-Monthly income
+MONTHLY INCOME
 Existing obligations
 Savings
 Employment status
@@ -146,7 +146,7 @@ Costs
 Benefits
 before applying.
 
-🧮 Explainable Affordability Engine
+🧮  EXPLANABLE AFFORDABILITY ENGINE 
 At the heart of FinPath AI is an explainable financial calculation engine built using deterministic Python-based logic.
 
 Unlike generative AI outputs, every financial number produced by the system is reproducible and verifiable.
