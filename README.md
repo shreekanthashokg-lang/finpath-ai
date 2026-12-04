@@ -55,7 +55,7 @@ Product Comparison
         ↓
 Decision Support
         ↓
-Application Confidence
+APPLICATION CONFIDENCE
 At every stage, users receive:
 
 ✅ Personalized guidance
@@ -73,7 +73,7 @@ At every stage, users receive:
 ✅ Next-step guidance
 
 🎯 Core Vision
-Financial guidance should feel like having a trusted advisor sitting next to you.
+FINANCIAL GUIDANCE SHOULD FEEL LIKE HAVING A TRUSTED ADVISOR  SITTING NEXT TO YOU. 
 
 Our vision is to create an AI-powered financial co-pilot that helps users:
 
