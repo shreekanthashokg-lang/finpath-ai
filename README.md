@@ -178,7 +178,7 @@ Every financial output is:
 Design Philosophy
 AI Explains Numbers
 
-Python Computes Numbers
+PYTHON COMPUTER MATTERS
 
 User Makes Decisions
 The AI layer never performs financial calculations directly.
