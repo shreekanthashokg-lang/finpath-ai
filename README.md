@@ -175,7 +175,7 @@ Every financial output is:
 
 ✅ AI-Hallucination-Free
 
-Design Philosophy
+DESIGN PHILOSOPY
 AI Explains Numbers
 
 PYTHON COMPUTER MATTERS
