@@ -117,14 +117,14 @@ Debt burden
 ✅ Improve Loan Readiness
 Provide actionable recommendations such as:
 
-Reduce debt burden
+REDUCE THE DEBT BURDEN 
 Increase savings buffer
 Improve documentation
 Optimize credit utilization
 ✅ Complete Documentation
 Ensure users have:
 
-Identity Proof
+IDENTIFY THE PROOF
 Address Proof
 Income Proof
 Employment Verification
