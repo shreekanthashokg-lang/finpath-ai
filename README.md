@@ -217,7 +217,7 @@ Improvement Areas
 WHY THIS SCORE MATTERS 
 The score helps users:
 
-Identify weaknesses
+IDENTIFY WEEKNESS
 Improve readiness
 Reduce application risk
 Understand financial health
