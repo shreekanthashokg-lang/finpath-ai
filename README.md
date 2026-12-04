@@ -140,7 +140,7 @@ Tradeoffs
 ✅ Make Informed Decisions
 Help users understand:
 
-Financial implications
+FINANCIAL IMPLEMENTIONS
 Risks
 Costs
 Benefits
