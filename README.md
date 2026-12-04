@@ -324,7 +324,7 @@ Phase 4
 
 🎯 AI-Powered Goal Planning
 
-🔔 Proactive Financial Alerts
+🔔 PROACTIVE FINANCIAL ALERTS
 
 🔥 HACKTHON PITCH TAGLINE
 
