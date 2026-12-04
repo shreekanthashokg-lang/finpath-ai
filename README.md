@@ -20,7 +20,7 @@ Full of unfamiliar terminology
 Lacking transparency
 Whether applying for a personal loan, home loan, vehicle loan, or credit product, users frequently face questions such as:
 
-❓ Common User Questions
+❓ COMMON USER QUESTIONS
 Can I actually afford this loan?
 Why was my application rejected?
 What is my ideal EMI range?
@@ -38,7 +38,7 @@ FinPath AI provides a guided journey.
 💡 Our Solution
 FinPath AI converts complex financial workflows into structured AI-assisted journeys.
 
-Instead of overwhelming users with forms, terminology, and calculations, FinPath AI breaks the process into easy-to-understand milestones and actionable steps.
+INSTEAD OF OVERWHELMING  users with forms, terminology, and calculations, FinPath AI breaks the process into easy-to-understand milestones and actionable steps.
 
 Loan Readiness Journey
 Goal Definition
