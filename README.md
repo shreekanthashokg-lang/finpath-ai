@@ -188,7 +188,7 @@ All critical computations are handled by deterministic financial logic.
 🏆 Loan Readiness Score
 FinPath AI introduces a simple, user-friendly readiness score that helps users understand how prepared they are before applying.
 
-Scoring Model
+SCORING THE MODEL
 Income Stability
 + Savings Cushion
 + Existing Debt Burden
@@ -214,7 +214,7 @@ Improvement Areas
 
 ⚠ Increase Emergency Fund
 
-Why This Score Matters
+WHY THIS SCORE MATTERS 
 The score helps users:
 
 Identify weaknesses
