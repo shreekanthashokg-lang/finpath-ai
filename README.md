@@ -89,7 +89,7 @@ This is not a chatbot.
 
 This is a personalized financial pathway.
 
-Users are guided step-by-step through their loan readiness process with progress tracking and contextual recommendations.
+USERS ARE GUIDED STEP BY STEP through their loan readiness process with progress tracking and contextual recommendations.
 
 Journey Stages
 ✅ Define Loan Goal
