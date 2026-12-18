@@ -40,7 +40,7 @@ FinPath AI converts complex financial workflows into structured AI-assisted jour
 
 INSTEAD OF OVERWHELMING  users with forms, terminology, and calculations, FinPath AI breaks the process into easy-to-understand milestones and actionable steps.
 
-Loan Readiness Journey
+LOAN READINESS JOURNEY
 Goal Definition
         ↓
 Financial Assessment
