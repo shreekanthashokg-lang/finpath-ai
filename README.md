@@ -75,7 +75,7 @@ At every stage, users receive:
 🎯 Core Vision
 FINANCIAL GUIDANCE SHOULD FEEL LIKE HAVING A TRUSTED ADVISOR  SITTING NEXT TO YOU. 
 
-Our vision is to create an AI-powered financial co-pilot that helps users:
+OUR VISION IS TO CREATE AN AI-powered financial co-pilot that helps users:
 
 UNDERSTAND FINANCIAL PRODUCTS
 Prepare correctly
