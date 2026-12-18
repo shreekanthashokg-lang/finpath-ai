@@ -77,7 +77,7 @@ FINANCIAL GUIDANCE SHOULD FEEL LIKE HAVING A TRUSTED ADVISOR  SITTING NEXT TO YO
 
 Our vision is to create an AI-powered financial co-pilot that helps users:
 
-Understand financial products
+UNDERSTAND FINANCIAL PRODUCTS
 Prepare correctly
 Improve eligibility
 Avoid mistakes
