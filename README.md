@@ -3,7 +3,7 @@ Your Financial Journey Co-Pilot
 Track 2: AI-Powered Financial Journeys
 Paytm Build for India AI Hackathon • Bengaluru Edition
 
-Most financial apps answer questions. FinPath AI guides decisions.
+MOST FINANCIAL APPS ANSWER QUESTIONS; BUT FinPath AI guides decisions.
 
 FinPath AI is an AI-powered financial journey platform designed to help users navigate complex financial decisions with confidence. Rather than acting as a traditional chatbot that simply responds to queries, FinPath AI provides a structured, personalized, and explainable pathway that walks users through every stage of their financial journey.
 
