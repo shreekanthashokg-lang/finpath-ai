@@ -33,7 +33,7 @@ How do I compare loan offers fairly?
 What should I do next?
 Most financial apps provide answers.
 
-FinPath AI provides a guided journey.
+FinPath AI PROVIDES END TO END GUIDED JOURNEY. 
 
 💡 Our Solution
 FinPath AI converts complex financial workflows into structured AI-assisted journeys.
