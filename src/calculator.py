@@ -2,7 +2,12 @@
 All functions are pure, unit-testable, and auditable."""
 import numpy as np
 
+if principal <= 0:
+    raise ValueError("Loan amount must be greater than zero.")
 
+if tenure_months <= 0:
+    raise ValueError("Loan tenure must be greater than zero.")
+    
 def emi(principal: float, annual_rate_pct: float, tenure_months: int) -> dict:
     """Standard reducing-balance EMI (monthly rests)."""
     if tenure_months <= 0 or principal <= 0:
@@ -20,11 +25,7 @@ def emi(principal: float, annual_rate_pct: float, tenure_months: int) -> dict:
         "monthly_rate": round(r, 6),
     }
 
-if principal <= 0:
-    raise ValueError("Loan amount must be greater than zero.")
 
-if tenure_months <= 0:
-    raise ValueError("Loan tenure must be greater than zero.")
 
 def affordability(emi_val: float, monthly_income: float, monthly_expenses: float) -> dict:
     surplus = monthly_income - monthly_expenses
